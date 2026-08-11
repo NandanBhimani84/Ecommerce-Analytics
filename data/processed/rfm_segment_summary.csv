@@ -1,0 +1,7 @@
+segment,customers,avg_monetary,total_monetary,avg_frequency,avg_recency,pct_customers,pct_revenue
+New Customers,36345,164.39,5974684.95,1.0,90.45,38.9,38.7
+At-Risk High Value,14414,310.47,4475091.44,1.06,393.62,15.4,29.0
+Needs Attention,18354,150.51,2762523.01,1.01,222.8,19.7,17.9
+Lost / One-Time,22426,72.7,1630429.12,1.0,395.99,24.0,10.6
+Potential Loyalists,1696,300.25,509226.02,2.03,134.99,1.8,3.3
+Loyal / Champions,123,551.38,67819.21,3.52,90.23,0.1,0.4

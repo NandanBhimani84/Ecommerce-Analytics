@@ -1,0 +1,21 @@
+# Raw data - download from Kaggle (see README section 2), too large for git
+data/raw/
+
+# Large processed intermediate files - regenerate with scripts/01_clean_and_merge.py
+# (kept locally for your own use, but exclude from git to stay under GitHub's file size limits)
+data/processed/master_order_items.csv
+data/processed/order_level.csv
+data/processed/olist.db
+data/processed/rfm_segments.csv
+
+# Keep these small summary files in git - they're what a recruiter would actually open:
+# data/processed/rfm_segment_summary.csv
+# data/processed/cohort_retention_matrix.csv
+# data/processed/cohort_size_matrix.csv
+
+# Personal prep notes - not meant for the public repo
+docs/
+
+__pycache__/
+*.pyc
+.DS_Store
